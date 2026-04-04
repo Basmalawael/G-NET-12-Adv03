@@ -124,7 +124,7 @@ namespace G_NET_12_Adv03
             */
             #endregion
 
-            #region Exercise 2: Leaderboard:
+            #region Exercise 2: Leaderboard: 
 
             /*
             //Print all entries
