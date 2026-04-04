@@ -14,7 +14,7 @@ namespace G_NET_12_Adv03
         static void Main(string[] args)
         {
 
-            #region Exercise 1: Student Grade Manager:
+            #region Exercise 1: Student Grade Manager: 
 
             /*
             List<int> Grade = new List<int>() { 85, 92, 78, 95, 88, 70, 100, 65 };
